@@ -1,0 +1,18 @@
+{
+  "name": "Budget de couple — 50/30/20",
+  "short_name": "Budget couple",
+  "description": "Répartition du budget de couple proportionnelle aux revenus, selon la règle 50/30/20 personnalisable.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1C2B3A",
+  "theme_color": "#1C2B3A",
+  "lang": "fr",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

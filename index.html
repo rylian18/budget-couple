@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Budget de couple</title>
+<meta name="description" content="Répartition du budget de couple selon la règle 50/30/20, proportionnelle aux revenus." />
+<meta name="theme-color" content="#1C2B3A" />
+<link rel="manifest" href="manifest.json" />
+<link rel="icon" href="icon-192.png" />
+<link rel="apple-touch-icon" href="icon-192.png" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<meta name="apple-mobile-web-app-title" content="Budget couple" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+
+<style>
+  * { -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; padding: 0; background: #1C2B3A; }
+  body { font-family: 'Inter', sans-serif; }
+  .num { font-family: 'IBM Plex Mono', monospace; font-variant-numeric: tabular-nums; }
+  .disp { font-family: 'Fraunces', serif; }
+  input, select, textarea {
+    font-family: inherit;
+    background: #F6F1E4;
+    border: 1px solid #D8D2BE;
+    border-radius: 6px;
+    padding: 8px 10px;
+    font-size: 14px;
+    color: #1C2B3A;
+    box-sizing: border-box;
+    width: 100%;
+  }
+  input:focus, select:focus, textarea:focus { outline: none; border-color: #B8902E; }
+  input.transparent-name {
+    background: transparent; border: none; color: #F6F1E4; font-weight: 600;
+    font-size: 14px; padding: 2px 0; border-bottom: 1px dashed #55606B;
+    border-radius: 0;
+  }
+  button.iconbtn {
+    background: transparent; border: none; cursor: pointer; color: #C9C3B0;
+    display: flex; align-items: center; justify-content: center; padding: 6px; border-radius: 6px;
+  }
+  button.iconbtn:hover { background: rgba(255,255,255,0.08); }
+  #root { min-height: 100vh; }
+  #boot-loading {
+    color: #EFEAD8; text-align: center; padding: 3rem; font-family: 'Inter', sans-serif;
+  }
+</style>
+</head>
+<body>
+<div id="root"><div id="boot-loading">Chargement…</div></div>
+
+<script src="app.js"></script>
+
+<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('service-worker.js').catch(() => {});
+    });
+  }
+</script>
+</body>
+</html>
